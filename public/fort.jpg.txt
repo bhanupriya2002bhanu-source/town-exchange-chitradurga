@@ -1,0 +1,1 @@
+Download a real Chitradurga Fort image and save as public/fort.jpg
